@@ -10,10 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from waffle device
 $(call inherit-product, device/oneplus/waffle/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common Infinity stuff.
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_waffle
+PRODUCT_NAME := infinity_waffle
 PRODUCT_DEVICE := waffle
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
@@ -28,3 +28,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=CPH2581 \
     SystemDevice=OP595DL1 \
     SystemName=CPH2581
+
+# Flags
+INFINITY_MAINTAINER := DqrKnz
+TARGET_HAS_UDFPS := true
+WITH_GAPPS := true
