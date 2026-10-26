@@ -29,6 +29,15 @@ TARGET_SCREEN_WIDTH := 1440
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml
 
+# Sensors
+# The fusionlight ALS SubHAL samples the screen through vendor.lineage.oplus_als
+# instead of the QTI CWB client, which crashes the OSS composer (the stock
+# libsdmextension only implements the OPlus CWB variant).
+$(call soong_config_set,oplus_sensors,uses_als_capture,true)
+
+PRODUCT_PACKAGES += \
+    vendor.lineage.oplus_als.service
+
 # Keymint
 PRODUCT_PACKAGES += \
 
