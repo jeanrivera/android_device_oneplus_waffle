@@ -13,3 +13,7 @@ vendor.usb.product_string=OnePlus 12
 # Camera
 ro.vendor.oplus.market.enname=OnePlus 12
 ro.vendor.oplus.market.name=OnePlus 12
+ro.vendor.oplus.camera.backCamSize=50MP+48MP+64MP
+ro.vendor.oplus.camera.frontCamSize=32MP
+ro.vendor.oplus.camera.isHasselbladCamera=0
+ro.vendor.oplus.camera.isSupportExplorer=0
