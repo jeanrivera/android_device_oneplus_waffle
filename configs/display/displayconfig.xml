@@ -270,5 +270,20 @@
         <timeMaxSecs>300</timeMaxSecs>         // Maximum time of HBM allowed in that window.
         <timeMinSecs>60</timeMinSecs>          // Minimum time remaining required to switch
         </timing>                              //   HBM on for.
+
+        <!-- HDR headroom as a function of the current SDR brightness. Taken
+             from the stock CPH2581 display config; used by
+             DisplayPowerController to map SDR nits to the HDR ratio. The SDR
+             brightness curve above is untouched. -->
+        <sdrHdrRatioMap>
+            <point>
+                <sdrNits>2.000</sdrNits>
+                <hdrRatio>8.000</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>500.000</sdrNits>
+                <hdrRatio>1.5</hdrRatio>
+            </point>
+        </sdrHdrRatioMap>
     </highBrightnessMode>
 </displayConfiguration>
