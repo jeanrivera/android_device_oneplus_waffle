@@ -7,6 +7,10 @@
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
 
+# UDFPS: build the SystemUI icon/animation packages
+# (vendor/extras/themes/themes.mk gates UdfpsIcons/UdfpsAnimations on this)
+TARGET_HAS_UDFPS := true
+
 # Alert slider
 PRODUCT_PACKAGES += \
     KeyHandler \
