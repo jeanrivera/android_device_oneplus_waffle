@@ -10,3 +10,7 @@ ro.vendor.oplus.sensor.brl_receive=true
 ro.vendor.oplus.sensor.high_pwm_rgb=true
 ro.vendor.oplus.sensor.lb_algo=true
 ro.vendor.oplus.sensor.use_black_mode=true
+
+# ALS capture: screen area sampled for fusion-light correction
+# (left top right bottom; a zero left is treated as "unset" and aborts the service)
+vendor.sensors.als_correction.grabrect=560 0 880 160
