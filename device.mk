@@ -104,3 +104,7 @@ $(call inherit-product, vendor/oneplus/waffle/waffle-vendor.mk)
 
 # Camera (Oplus camera port)
 $(call inherit-product, vendor/oneplus/camera-waffle/camera-waffle.mk)
+
+# Dolby Atmos UI (Lunaris DAX3 port)
+PRODUCT_PACKAGES += \
+    LunarisDolby

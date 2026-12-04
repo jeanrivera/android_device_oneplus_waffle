@@ -14,3 +14,14 @@ install_symlink {
     installed_location: "firmware/wlan/qca_cld/kiwi_v2/WCNSS_qcom_cfg.ini",
     symlink_target: "/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini",
 }
+
+android_app_import {
+    name: "LunarisDolby",
+    apk: "prebuilts/LunarisDolby/LunarisDolby.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    system_ext_specific: true,
+}

@@ -14,3 +14,6 @@ ro.vendor.oplus.sensor.use_black_mode=true
 # ALS capture: screen area sampled for fusion-light correction
 # (left top right bottom; a zero left is treated as "unset" and aborts the service)
 vendor.sensors.als_correction.grabrect=560 0 880 160
+
+# Dolby Atmos (DAX3)
+ro.vendor.dolby.dax.version=DAX3_3.7.0.8_r1
