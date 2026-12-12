@@ -26,8 +26,20 @@ TARGET_SCREEN_HEIGHT := 3216
 TARGET_SCREEN_WIDTH := 1440
 
 # Display
+PRODUCT_PACKAGES += \
+    OplusMemc
+
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml
+    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml \
+    $(LOCAL_PATH)/configs/display/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/sdm_display_resolution_extn.xml
+
+$(call soong_config_set_bool,oplus_memc,enabled,true)
+$(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
+$(call soong_config_set,qtidisplay,pxlw_sm8650_vendor_namespace,vendor/oneplus/waffle)
+$(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
+
+# Fingerprint
+$(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
 # Sensors
 # The fusionlight ALS SubHAL samples the screen through vendor.lineage.oplus_als
@@ -71,7 +83,8 @@ PRODUCT_COPY_FILES += $(foreach f,$(REGIONAL_PROP_FILES), \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    hardware/pixelworks/interfaces
 
 # Telephony
 PRODUCT_PACKAGES += \
@@ -104,7 +117,6 @@ $(call inherit-product, vendor/oneplus/waffle/waffle-vendor.mk)
 
 # Camera (Oplus camera port)
 $(call inherit-product, vendor/oneplus/camera-waffle/camera-waffle.mk)
-
 # Dolby Atmos UI (Lunaris DAX3 port)
 PRODUCT_PACKAGES += \
     LunarisDolby
