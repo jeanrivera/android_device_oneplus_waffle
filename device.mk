@@ -26,8 +26,8 @@ TARGET_SCREEN_HEIGHT := 3216
 TARGET_SCREEN_WIDTH := 1440
 
 # Display
-PRODUCT_PACKAGES += \
-    OplusMemc
+# OplusMemc: not in our tree (upstream ships the app with their blob set).
+# The oplus_memc soong config below stays; it is inert without the package.
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml \
