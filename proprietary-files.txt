@@ -2244,10 +2244,10 @@ vendor/gpu/kbc/unified_kbcs_64.bin
 vendor/gpu/kbc/unified_ksqs.bin
 
 # Media (Dolby Vision)
-my_product/lib64/libdolbyeffect_4.1.so:product/lib64/libdolbyeffect_4.1.so
-my_product/lib64/liboplusdolbyeffect_4.1.so:product/lib64/liboplusdolbyeffect_4.1.so
+my_product/lib64/libdolbyeffect_5.0.so:product/lib64/libdolbyeffect_5.0.so
+my_product/lib64/liboplusdolbyeffect_5.0.so:product/lib64/liboplusdolbyeffect_5.0.so
 system/etc/dolby_vision.cfg
-system/lib64/vendor.dolby.dvs-V1-ndk.so
+system/lib64/vendor.dolby.dvs-V2-ndk.so
 vendor/persist/display/dolby_vision.cfg
 
 # Media configs
@@ -2301,11 +2301,15 @@ odm/lib64/libui.so:vendor/lib64/libui-stock.so;FIX_SONAME
 
 # OPLUS Display
 odm/etc/vintf/manifest/manifest_oplus_cwb_aidl.xml
-odm/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so
+# built from hardware/oplus/interfaces since the OOS 17 sync:
+# odm/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so
 vendor/lib64/libcwb_qcom_aidl.so
-vendor/lib64/vendor.oplus.hardware.cwb-V1-ndk.so
-vendor/lib64/vendor.oplus.hardware.cwb@1.0.so
-vendor/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so;MODULE_SUFFIX=_vendor
+# built from hardware/oplus/interfaces since the OOS 17 sync:
+# vendor/lib64/vendor.oplus.hardware.cwb-V1-ndk.so
+# built from hardware/oplus/interfaces (hidl) since the OOS 17 sync:
+# vendor/lib64/vendor.oplus.hardware.cwb@1.0.so
+# built from hardware/oplus/interfaces since the OOS 17 sync:
+# vendor/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so;MODULE_SUFFIX=_vendor
 
 # Sensors
 vendor/lib64/sensors.qsh.so
