@@ -2182,7 +2182,9 @@ odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc
 odm/etc/vintf/manifest/manifest_oplus_face.xml
 odm/lib64/libstfaceunlockocl.so
 odm/init.oplus.face.rc
-vendor/lib64/libcamera2ndk_vendor.so
+# built by the platform (frameworks/av camera ndk); shipping it as a blob shadows
+# that module and duplicates the installed file
+# vendor/lib64/libcamera2ndk_vendor.so
 
 # Face unlock firmware
 odm/vendor/firmware/facereg.b00
