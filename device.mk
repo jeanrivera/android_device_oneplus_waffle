@@ -82,13 +82,9 @@ PRODUCT_COPY_FILES += $(foreach f,$(REGIONAL_PROP_FILES), \
     $(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/etc/$(patsubst $(LOCAL_PATH)/properties/%,%,$(f)))
 
 # Soong namespaces
-# hardware/pixelworks/interfaces is deliberately not built from source here:
-# our blob tree (vendor/oneplus/waffle) already ships
-# vendor.pixelworks.hardware.display-V2-ndk, and kati aborts with
-# "MODULE.TARGET.SHARED_LIBRARIES.vendor.pixelworks.hardware.display-V2-ndk
-# already defined" when both exist. Re-add it once the blob is dropped.
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    hardware/pixelworks/interfaces
 
 # Telephony
 PRODUCT_PACKAGES += \
