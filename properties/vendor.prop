@@ -26,3 +26,7 @@ ro.vendor.oplus.camera.isSupportExplorer=0
 # from recovery. Remove once the boot loop is fixed.
 persist.logd.logpersistd=logcatd
 persist.logd.size=2M
+
+# BISECT DEBUG (remove when the boot loop is fixed): force adb on at boot so a
+# crash-looping system_server can be inspected without the UI.
+persist.sys.usb.config=adb
