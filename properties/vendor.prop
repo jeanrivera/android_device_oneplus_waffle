@@ -20,3 +20,9 @@ ro.vendor.oplus.camera.backCamSize=50MP+48MP+64MP
 ro.vendor.oplus.camera.frontCamSize=32MP
 ro.vendor.oplus.camera.isHasselbladCamera=0
 ro.vendor.oplus.camera.isSupportExplorer=0
+
+# Persistent logging for the 20261213 boot-regression bisect: logd writes to
+# /data/misc/logd so a system_server crash survives the restart and can be read
+# from recovery. Remove once the boot loop is fixed.
+persist.logd.logpersistd=logcatd
+persist.logd.size=2M
