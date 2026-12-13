@@ -81,12 +81,6 @@ PRODUCT_COPY_FILES += $(foreach f,$(REGIONAL_PROP_FILES), \
     $(f):$(TARGET_COPY_OUT_ODM)/etc/$(patsubst $(LOCAL_PATH)/properties/%,%,$(f)) \
     $(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/etc/$(patsubst $(LOCAL_PATH)/properties/%,%,$(f)))
 
-# BISECT DEBUG: persistent logcat so a crashing system_server can be read from
-# recovery (logpersist.start carries logcatd.rc; userdebug-only otherwise).
-PRODUCT_PACKAGES += \
-    logpersist.start \
-    logcatd
-
 # Soong namespaces
 # hardware/pixelworks/interfaces is deliberately not built from source here:
 # our blob tree (vendor/oneplus/waffle) already ships
