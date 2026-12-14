@@ -32,5 +32,3 @@ TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
 # Include the proprietary files BoardConfig.
 include vendor/oneplus/waffle/BoardConfigVendor.mk
 
-# Include the Oplus camera port board flags
-include vendor/oneplus/camera-waffle/BoardConfig.mk
